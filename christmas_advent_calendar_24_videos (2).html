@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Advent Calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:24px 14px;font-family:Arial,sans-serif;color:#fff;
+background:linear-gradient(145deg,#082d20,#07552e 55%,#123c2a);min-height:100vh}
+header{text-align:center;max-width:850px;margin:0 auto 24px}
+h1{font-size:clamp(2rem,6vw,3.2rem);color:#ffdf80;margin:10px 0}
+.subtitle{letter-spacing:2px;font-weight:bold}
+.intro{line-height:1.6;max-width:650px;margin:12px auto}
+.calendar{max-width:950px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.door{min-height:125px;border:3px solid #f4d36a;border-radius:15px;
+background:linear-gradient(145deg,#c52a36,#8f1422);color:white;text-decoration:none;
+display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+padding:10px;text-align:center;box-shadow:0 5px 0 #5c1019;transition:.15s}
+.door:nth-child(3n){background:linear-gradient(145deg,#e1ae35,#a66b12);color:#183b29}
+.door:nth-child(4n){background:linear-gradient(145deg,#187443,#07552e);color:white}
+.door:hover,.door:focus{transform:translateY(-3px);outline:3px solid white}
+.number{font-size:2rem;font-weight:bold}
+.label{font-weight:bold;font-size:.95rem}
+.hint{font-size:.72rem;letter-spacing:1px}
+footer{text-align:center;margin:28px auto 10px;color:#f8e9c2}
+.note{font-size:.82rem;color:#f8e9c2;max-width:800px;margin:16px auto;text-align:center;line-height:1.5}
+@media(max-width:600px){.calendar{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.door{min-height:115px;padding:8px}.label{font-size:.82rem}}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:2.3rem">❄️ 🎅 🎁 ⭐</div>
+<h1>Christmas Advent Calendar</h1>
+<div class="subtitle">24 DAYS • 24 VIDEOS • ONE CHRISTMAS!</div>
+<p class="intro">Welcome! Open one door every day and enjoy a short Christmas video in English. Discover British adverts, Christmas traditions, food, music and festive stories. Merry Christmas!</p>
+</header>
+<main class="calendar">
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+Christmas+advert+1+minute" target="_blank" rel="noopener">
+        <span class="number">1</span>
+        <span class="label">British Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=John+Lewis+Christmas+advert+short+2+minutes" target="_blank" rel="noopener">
+        <span class="number">2</span>
+        <span class="label">John Lewis Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=London+Christmas+lights+short+video+2+minutes" target="_blank" rel="noopener">
+        <span class="number">3</span>
+        <span class="label">Christmas lights in London</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+Christmas+crackers+tradition+short+video" target="_blank" rel="noopener">
+        <span class="number">4</span>
+        <span class="label">Christmas crackers</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Coca+Cola+Christmas+advert+short+2+minutes" target="_blank" rel="noopener">
+        <span class="number">5</span>
+        <span class="label">Coca-Cola Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+mince+pies+recipe+short+video+2+minutes" target="_blank" rel="noopener">
+        <span class="number">6</span>
+        <span class="label">Making mince pies</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=UK+Christmas+jumper+day+short+video" target="_blank" rel="noopener">
+        <span class="number">7</span>
+        <span class="label">Christmas jumpers</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Father+Christmas+UK+tradition+short+video" target="_blank" rel="noopener">
+        <span class="number">8</span>
+        <span class="label">Father Christmas in Britain</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Sainsburys+Christmas+advert+short+2+minutes" target="_blank" rel="noopener">
+        <span class="number">9</span>
+        <span class="label">Sainsbury's Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+Christmas+tree+decorating+short+video" target="_blank" rel="noopener">
+        <span class="number">10</span>
+        <span class="label">Decorating a Christmas tree</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Christmas+pudding+British+tradition+short+video" target="_blank" rel="noopener">
+        <span class="number">11</span>
+        <span class="label">Christmas pudding</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+Christmas+songs+short+video+2+minutes" target="_blank" rel="noopener">
+        <span class="number">12</span>
+        <span class="label">Christmas songs</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+Christmas+dinner+short+video" target="_blank" rel="noopener">
+        <span class="number">13</span>
+        <span class="label">A British Christmas dinner</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Aldi+Kevin+the+Carrot+Christmas+advert+short" target="_blank" rel="noopener">
+        <span class="number">14</span>
+        <span class="label">Aldi Kevin the Carrot</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Christmas+stockings+British+tradition+short+video" target="_blank" rel="noopener">
+        <span class="number">15</span>
+        <span class="label">Christmas stockings</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Christmas+in+London+short+video+2+minutes" target="_blank" rel="noopener">
+        <span class="number">16</span>
+        <span class="label">Christmas in London</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Boxing+Day+UK+tradition+short+video" target="_blank" rel="noopener">
+        <span class="number">17</span>
+        <span class="label">Boxing Day</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+Christmas+sweets+short+video" target="_blank" rel="noopener">
+        <span class="number">18</span>
+        <span class="label">Christmas sweets</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Christmas+animation+short+film+2+minutes" target="_blank" rel="noopener">
+        <span class="number">19</span>
+        <span class="label">A Christmas animation</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=UK+Christmas+market+short+video" target="_blank" rel="noopener">
+        <span class="number">20</span>
+        <span class="label">Christmas markets</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Santa+reindeer+Christmas+short+animation+2+minutes" target="_blank" rel="noopener">
+        <span class="number">21</span>
+        <span class="label">Reindeer and Santa</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=British+Christmas+carols+short+video" target="_blank" rel="noopener">
+        <span class="number">22</span>
+        <span class="label">Christmas carols</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Christmas+story+animation+short+2+minutes" target="_blank" rel="noopener">
+        <span class="number">23</span>
+        <span class="label">A Christmas story</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="https://www.youtube.com/results?search_query=Merry+Christmas+short+video+English" target="_blank" rel="noopener">
+        <span class="number">24</span>
+        <span class="label">Merry Christmas!</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+</main>
+<p class="note">Video tip: choose a video that is no longer than 2 minutes. YouTube search results can change, so check the duration before showing a video to the class.</p>
+<footer>🎄 Merry Christmas! 🎄</footer>
+</body>
+</html>
